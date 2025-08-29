@@ -1,0 +1,37 @@
+.admin-articles {
+  padding: 20px;
+}
+
+.article-form {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.article-form input,
+.article-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.admin-articles ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.admin-articles li {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.article-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+

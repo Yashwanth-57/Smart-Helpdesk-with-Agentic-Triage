@@ -1,0 +1,15 @@
+.dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.dashboard p {
+  font-size: 1rem;
+  color: #666;
+}

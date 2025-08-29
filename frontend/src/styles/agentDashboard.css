@@ -1,0 +1,98 @@
+.agent-dashboard {
+  padding: 30px;
+}
+
+.agent-dashboard h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #222;
+}
+
+.agent-dashboard ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}
+
+.agent-dashboard li {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  padding: 16px;
+}
+
+.agent-dashboard li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.15);
+}
+
+.ticket-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.ticket-info strong {
+  font-size: 18px;
+  color: #333;
+}
+
+.ticket-meta {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+.ticket-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.ticket-actions a,
+.ticket-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease-in-out;
+}
+
+.ticket-actions a {
+  background: #007bff;
+  color: white;
+}
+
+.ticket-actions a:hover {
+  background: #0056b3;
+}
+
+.ticket-actions button {
+  background: #28a745;
+  color: white;
+}
+
+.ticket-actions button:hover {
+  background: #1e7e34;
+}
+
+.ticket-actions button[disabled] {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.no-tickets {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  margin-top: 20px;
+}
+

@@ -1,0 +1,33 @@
+.admin-dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-dashboard h2 {
+  font-size: 1.8rem;
+  color: #3f3c3c;
+  margin-bottom: 20px;
+}
+
+.admin-dashboard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-dashboard li {
+  font-size: 1.1rem;
+  
+  margin-bottom: 10px;
+}
+
+.admin-dashboard li a {
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.2s ease;
+}
+
+.admin-dashboard li a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
